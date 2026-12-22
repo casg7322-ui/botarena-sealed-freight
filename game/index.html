@@ -3,27 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sealed Freight — BotArena: replayable sealed-bid bot duels</title>
+<title>Sealed Freight — BotArena: 10 bots, 5-season league, seed+hash replay proof</title>
 <link rel="stylesheet" href="arena.css">
 </head>
 <body>
 <div id="app">
   <header>
     <h1>SEALED <em>FREIGHT</em></h1>
-    <span class="sub">BotArena — 30 sealed-bid delivery orders × 2 seat-swapped legs · 24 capacity · lowest valid bid wins · every duel replayable from its seed</span>
+    <span class="sub">BotArena — 30 sealed-bid orders × 2 seat-swapped legs · 24 capacity ·
+      lowest valid bid wins · 10 bots · every duel replayable from its seed</span>
     <nav>
       <button data-screen="arena">Arena</button>
-      <button data-screen="replay">Replay</button>
-      <button data-screen="league">Leaderboard</button>
-      <button data-screen="compare">Version compare</button>
+      <button data-screen="replay">Replay + proof</button>
+      <button data-screen="season">Season league</button>
+      <button data-screen="compare">Version A/B</button>
+      <button data-screen="rules">Rules &amp; bots</button>
       <button data-screen="dev">Developer</button>
     </nav>
   </header>
   <main id="screen"></main>
 </div>
-<script src="src/duel-engine-sealed-bid.js"></script>
-<script src="src/bots-reference-strategies.js"></script>
-<script src="src/duel-log-export-import-json.js"></script>
-<script src="src/app-screens-arena-replay-league.js"></script>
+<script src="src/duel-engine-sealed-bid-rules.js"></script>
+<script src="src/bots-ten-reference-strategies.js"></script>
+<script src="src/season-league-elo-standings.js"></script>
+<script src="src/version-compare-ab-statistics.js"></script>
+<script src="src/replay-export-import-json-verify.js"></script>
+<script src="src/app-screens-arena-replay-season.js"></script>
 </body>
 </html>
