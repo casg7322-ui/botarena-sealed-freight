@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sealed Freight — BotArena: replayable sealed-bid bot duels</title>
+<link rel="stylesheet" href="arena.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>SEALED <em>FREIGHT</em></h1>
+    <span class="sub">BotArena — 30 sealed-bid delivery orders × 2 seat-swapped legs · 24 capacity · lowest valid bid wins · every duel replayable from its seed</span>
+    <nav>
+      <button data-screen="arena">Arena</button>
+      <button data-screen="replay">Replay</button>
+      <button data-screen="league">Leaderboard</button>
+      <button data-screen="compare">Version compare</button>
+      <button data-screen="dev">Developer</button>
+    </nav>
+  </header>
+  <main id="screen"></main>
+</div>
+<script src="src/duel-engine-sealed-bid.js"></script>
+<script src="src/bots-reference-strategies.js"></script>
+<script src="src/duel-log-export-import-json.js"></script>
+<script src="src/app-screens-arena-replay-league.js"></script>
+</body>
+</html>
